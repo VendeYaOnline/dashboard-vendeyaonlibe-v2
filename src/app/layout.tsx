@@ -29,12 +29,7 @@ export const metadata: Metadata = {
     type: "website", locale: "es_CO", siteName: "VendeYaOnline", title, description,
   },
   twitter: { card: "summary_large_image", title, description },
-  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
-  icons: {
-    icon: "/logo.png",
-    apple: "/logo.png",
-  },
-};
+  robots: { index: false, follow: false, googleBot: { index: false, follow: false } },};
 
 export default function RootLayout({
   children,
