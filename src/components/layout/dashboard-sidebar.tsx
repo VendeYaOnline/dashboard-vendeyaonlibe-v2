@@ -71,7 +71,7 @@ export function DashboardSidebar() {
           {isMobileMenuOpen ? <X className="size-5" /> : <Menu className="size-5" />}
         </Button>
         <Link href="/" aria-label="VendeYaOnline" className="flex items-center">
-          <Image src="/logo.svg" alt="VendeYaOnline" width={36} height={36} priority className="size-9" />
+          <Image src="/logo.png" alt="VendeYaOnline" width={36} height={36} priority className="size-9" />
         </Link>
       </header>
 
@@ -83,7 +83,7 @@ export function DashboardSidebar() {
         )}
       >
         <div className="hidden items-center gap-3 px-5 py-5 lg:flex">
-          <Image src="/logo.svg" alt="" width={32} height={32} className="size-8" />
+          <Image src="/logo.png" alt="" width={32} height={32} className="size-8" />
           <span className="text-lg font-semibold">VendeYaOnline</span>
         </div>
 
